@@ -1,6 +1,11 @@
 <div align="center">
 
-# Rulechart
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
+  <img src="assets/logo.svg" alt="Rulechart" width="360">
+</picture>
+
+<br><br>
 
 **One model. One history. One rule to protect, govern and prove.**
 
