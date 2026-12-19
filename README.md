@@ -53,7 +53,7 @@ SaaS first, with on-premises deployment available for organizations that need th
 
 Rulechart is in active early development. Product code is private.
 
-For early access or partnerships, visit [rulechart.com](https://rulechart.com).
+For early access or partnerships, visit [rulechart.com](https://rulechart.com) or write to [hello@rulechart.com](mailto:hello@rulechart.com).
 
 ---
 
